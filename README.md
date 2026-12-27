@@ -7,7 +7,7 @@ Public mirror of the executed notebook for Assignment 07 (Deep Learning Practice
 
 ## Links
 - Open in Colab (from GitHub): https://colab.research.google.com/github/zyy2757/ai-intro-a07-uground/blob/main/A07_UGround_Inference_public_slim.ipynb
-- Rendered view (nbviewer): https://nbviewer.org/github/zyy2757/ai-intro-a07-uground/blob/main/A07_UGround_Inference_public_slim.ipynb
+- View rendered on GitHub: https://github.com/zyy2757/ai-intro-a07-uground/blob/main/A07_UGround_Inference_public_slim.ipynb
 
 ## Result
 ScreenSpot mobile subset, 20 iOS screenshots, zero-shot UGround-V1-2B: 15/20 = 75.0% (text 8/8, icon 7/12).
